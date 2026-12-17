@@ -1,0 +1,21 @@
+{
+  "title": "ספה תלת-מושבית IKEA KIVIK, אפורה",
+  "category_hint": "ריהוט > ספות",
+  "description": "ספה תלת-מושבית IKEA KIVIK בצבע אפור, בת 4 שנים.\nמידות: 228×95 ס\"מ.\nכיסוי נשלף, ניתן לכביסה.\nפגם: שריטה קטנה ברגל השמאלית (בתמונה 3).\nאיסוף עצמי מקומה 2 עם מעלית.",
+  "price_ils": 900,
+  "negotiable": true,
+  "condition": "used_good",
+  "city": "באר שבע",
+  "area": "רמות",
+  "delivery": "pickup_only",
+  "photos": ["photos/front.jpg", "photos/side.jpg", "photos/scratch.jpg"],
+  "photos_are_own": true,
+  "facts": {
+    "brand": "IKEA",
+    "model": "KIVIK",
+    "age_years": 4,
+    "included": ["cushions"],
+    "defects": ["שריטה קטנה ברגל"]
+  },
+  "unknown": []
+}
