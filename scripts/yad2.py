@@ -300,6 +300,8 @@ def cmd_declutter(a):
 
 
 def main(argv=None):
+    for st in (sys.stdout, sys.stderr):  # Hebrew in JSON output; Windows pipes default to a legacy codepage
+        if hasattr(st, "reconfigure"): st.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--state-dir")
     sub = ap.add_subparsers(dest="cmd", required=True)

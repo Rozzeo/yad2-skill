@@ -8,7 +8,7 @@ CLI = [sys.executable, "-I", str(ROOT / "scripts" / "yad2.py")]
 fails = []
 
 def run(*args, state):
-    p = subprocess.run(CLI + ["--state-dir", str(state)] + list(args), capture_output=True, text=True)
+    p = subprocess.run(CLI + ["--state-dir", str(state)] + list(args), capture_output=True, text=True, encoding="utf-8")
     return p.returncode, json.loads(p.stdout)
 
 def check(name, cond):
@@ -98,7 +98,7 @@ with tempfile.TemporaryDirectory() as d:
     check("declutter list hides done items", [i["item"] for i in r["result"]] == ["old monitor"])
 
     mode = oct((state / "declutter.json").stat().st_mode & 0o777)
-    check("state files are private (0600)", mode == "0o600")
+    check("state files are private (0600)", mode == "0o600" or sys.platform == "win32")  # no POSIX modes on Windows
 
 print(f"\n{len(fails)} failed" if fails else "\nall passed")
 sys.exit(1 if fails else 0)

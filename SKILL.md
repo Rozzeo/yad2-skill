@@ -23,6 +23,7 @@ Read [setup](references/setup.md) once per session, then only the route you need
 |---|---|
 | Find items, compare prices, ask a seller | [Buyer](references/buyer.md) |
 | Price, write, publish, edit, remove an own listing | [Seller](references/seller.md) |
+| Photos arrive in a Telegram channel ("sell this" + picture) | [Telegram](references/telegram.md), then Seller |
 | Buyer messages and replies | [Messages](references/messages.md) |
 | Unknown result, blocked page, errors | [Recovery](references/recovery.md) |
 
